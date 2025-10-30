@@ -1,5 +1,5 @@
 {
-  "name": "@getalby/nwc-mcp-server",
+  "name": "@iflow-mcp/nwc-mcp-server",
   "description": "MCP server for controlling a Lightning wallet using Nostr Wallet Connect",
   "repository": "https://github.com/getAlby/nwc-mcp-server.git",
   "version": "1.2.0",
